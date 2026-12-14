@@ -116,7 +116,11 @@ def main(wall, out):
     elements, skipped = fetch(cfg['filter'])
     rows = scout(elements, known, onmap, cfg)
     print(len(elements), 'OSM elements,', len(rows), 'new,', len(skipped), 'boxes skipped', skipped, file=sys.stderr)
-    assert len(rows) >= cfg['min'], f'only {len(rows)} new OSM places: refusing to overwrite'
+    try:  # refuse only a big drop from last week's file, which means the source failed part way
+        prev = json.load(open(out))['count']
+    except (OSError, ValueError, KeyError):
+        prev = 0
+    assert len(rows) >= max(1, prev // 2), f'only {len(rows)} places, last time {prev}: refusing to overwrite'
     json.dump({'source': 'OpenStreetMap contributors (ODbL)', 'link': 'https://www.openstreetmap.org/copyright', 'retrieved': date.today().isoformat(), 'count': len(rows), 'skipped': skipped,
                'fields': ['name', 'lat', 'lon', 'country', 'wikidata', 'kind', 'city', 'state', 'image', 'url'], wall: sorted(rows)},
               open(out, 'w'), ensure_ascii=False, separators=(',', ':'))

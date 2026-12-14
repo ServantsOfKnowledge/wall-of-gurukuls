@@ -104,7 +104,11 @@ def main(wall, out):
             seen[key] = [name, round(float(point[2]), 4), round(float(point[1]), 4), b.get('countryLabel', {}).get('value', ''), key,
                          kind_of(name + ' ' + label, cfg['kinds'], {'radio': 'radio', 'gurukuls': 'school'}.get(wall, 'bookshop'))]
         time.sleep(0.3)
-    assert len(seen) > cfg['min'], f'only {len(seen)} places: refusing to overwrite'
+    try:  # refuse only a big drop from last week's file, which means the source failed part way
+        prev = json.load(open(out))['count']
+    except (OSError, ValueError, KeyError):
+        prev = 0
+    assert len(seen) >= max(1, prev // 2), f'only {len(seen)} places, last time {prev}: refusing to overwrite'
     json.dump({'source': 'Wikidata (CC0)', 'retrieved': date.today().isoformat(), 'count': len(seen), 'fields': ['name', 'lat', 'lon', 'country', 'wikidata', 'kind'],
                wall: sorted(seen.values())}, open(out, 'w'), ensure_ascii=False, separators=(',', ':'))
     print(len(seen), wall, 'from', len(classes), 'classes')
