@@ -111,6 +111,10 @@
 "from": "https://www.somaiya-kalavidya.org/assets/mayasomaiya/img/homepage/favicon.png",
 "src": "assets/logos/somaiya.png"
 },
+"tipa": {
+"from": "https://icons.duckduckgo.com/ip3/tibetanarts.org.ico",
+"src": "assets/logos/tipa.ico"
+},
 "tm": {
 "from": "https://www.turquoisemountain.org/apple-touch-icon.png",
 "src": "assets/logos/tm.png"
