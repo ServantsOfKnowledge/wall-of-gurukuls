@@ -1,1 +1,122 @@
-{}
+{
+"acba": {
+"from": "https://images.squarespace-cdn.com/content/v1/61a8ff5e4c87e14f65c15eb4/117ab8f3-5be1-4e28-9205-8230da03f4fd/favicon.ico",
+"src": "assets/logos/acba.ico"
+},
+"campbell": {
+"from": "https://www.folkschool.org/wp-content/uploads/2022/07/favicon.ico",
+"src": "assets/logos/campbell.ico"
+},
+"chhayanaut": {
+"from": "https://chhayanaut.org/favicon.ico",
+"src": "assets/logos/chhayanaut.ico"
+},
+"cla": {
+"from": "https://www.cambodianlivingarts.org/en/wp-content/themes/cla/assets/images/favicon.png",
+"src": "assets/logos/cla.png"
+},
+"cttc": {
+"from": "https://www.textilescusco.org/favicon.png",
+"src": "assets/logos/cttc.png"
+},
+"darpana": {
+"from": "https://cdn.prod.website-files.com/5b0fd2359e07344d360d6815/5b10d97a5b79236d899340e4_darpana-fav-icon-256.png",
+"src": "assets/logos/darpana.png"
+},
+"gugak": {
+"from": "https://icons.duckduckgo.com/ip3/www.gugak.go.kr.ico",
+"src": "assets/logos/gugak.ico"
+},
+"gurukul-kangri": {
+"from": "https://www.gkv.ac.in/wp-content/uploads/2021/12/gkvlogo.png",
+"src": "assets/logos/gurukul-kangri.png"
+},
+"heeren": {
+"from": "https://www.flamencoheeren.com/wp-content/uploads/2020/12/cropped-cuadro_blanco-ret-180x180.png",
+"src": "assets/logos/heeren.png"
+},
+"iicd": {
+"from": "https://www.iicd.ac.in/wp-content/uploads/2025/09/cropped-IICD-Logo-2-180x180.png",
+"src": "assets/logos/iicd.png"
+},
+"isi-solo": {
+"from": "https://isi-ska.ac.id/wp-content/uploads/2021/02/favico-isi-ska.png",
+"src": "assets/logos/isi-solo.png"
+},
+"itcsra": {
+"from": "https://www.itcsra.org/public/frontend/images/favicon.png",
+"src": "assets/logos/itcsra.png"
+},
+"jingdezhen": {
+"from": "http://www.jci.edu.cn/favicon.ico",
+"src": "assets/logos/jingdezhen.ico"
+},
+"kala-bhavana": {
+"from": "https://www.visvabharati.ac.in/images/favicon.ico",
+"src": "assets/logos/kala-bhavana.ico"
+},
+"kalakshetra": {
+"from": "https://kalkbuckmedi21.s3.ap-south-1.amazonaws.com/2023/10/cropped-favicon.png",
+"src": "assets/logos/kalakshetra.png"
+},
+"kalamandalam": {
+"from": "https://kalamandalam.ac.in/wp-content/uploads/2024/12/kalamandalam-about-logo.png",
+"src": "assets/logos/kalamandalam.png"
+},
+"music-academy": {
+"from": "https://musicacademymadras.in/wp-content/uploads/2025/09/cropped-download-180x180.jpeg",
+"src": "assets/logos/music-academy.jpg"
+},
+"nca": {
+"from": "https://nca.edu.pk/images/favicon.ico",
+"src": "assets/logos/nca.ico"
+},
+"ninasam": {
+"from": "https://ninasam.org/wp-content/uploads/2026/02/ninasam-favicon-300x300.jpg",
+"src": "assets/logos/ninasam.jpg"
+},
+"norbulingka": {
+"from": "https://norbulingka.org/cdn/shop/files/NI-favicon.png?v=1712992000&width=180",
+"src": "assets/logos/norbulingka.png"
+},
+"npu": {
+"from": "https://icons.duckduckgo.com/ip3/pipers.ie.ico",
+"src": "assets/logos/npu.png"
+},
+"nrityagram": {
+"from": "https://www.nrityagram.org/img/ng-logo-favicon.png",
+"src": "assets/logos/nrityagram.png"
+},
+"penland": {
+"from": "https://penland.org/apple-touch-icon.png",
+"src": "assets/logos/penland.png"
+},
+"psta": {
+"from": "https://www.kingsactive.org/apple-touch-icon.png",
+"src": "assets/logos/psta.png"
+},
+"sables": {
+"from": "https://ecoledessables.org/wp-content/uploads/2023/04/ECOLE-DES-SABLES-Logo-small-1.png",
+"src": "assets/logos/sables.png"
+},
+"scuola-cuoio": {
+"from": "https://scuoladelcuoio.it/img/cms/app-iphone.png",
+"src": "assets/logos/scuola-cuoio.png"
+},
+"shaolin": {
+"from": "http://www.henanxinjiang.com/static/pc/images/index/shaolin.ico",
+"src": "assets/logos/shaolin.ico"
+},
+"somaiya": {
+"from": "https://www.somaiya-kalavidya.org/assets/mayasomaiya/img/homepage/favicon.png",
+"src": "assets/logos/somaiya.png"
+},
+"tm": {
+"from": "https://www.turquoisemountain.org/apple-touch-icon.png",
+"src": "assets/logos/tm.png"
+},
+"west-dean": {
+"from": "https://www.westdean.ac.uk/static/images/favicons/apple-touch-icon.53fd5.png",
+"src": "assets/logos/west-dean.png"
+}
+}
