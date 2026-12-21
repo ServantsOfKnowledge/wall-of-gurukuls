@@ -3,6 +3,10 @@
 "from": "https://images.squarespace-cdn.com/content/v1/61a8ff5e4c87e14f65c15eb4/117ab8f3-5be1-4e28-9205-8230da03f4fd/favicon.ico",
 "src": "assets/logos/acba.ico"
 },
+"bunditpatanasilpa": {
+"from": "https://www.bpi.ac.th/favicon/apple-icon-180x180.png",
+"src": "assets/logos/bunditpatanasilpa.png"
+},
 "campbell": {
 "from": "https://www.folkschool.org/wp-content/uploads/2022/07/favicon.ico",
 "src": "assets/logos/campbell.ico"
@@ -15,6 +19,10 @@
 "from": "https://www.cambodianlivingarts.org/en/wp-content/themes/cla/assets/images/favicon.png",
 "src": "assets/logos/cla.png"
 },
+"compagnons": {
+"from": "https://icons.duckduckgo.com/ip3/www.compagnons-du-devoir.com.ico",
+"src": "assets/logos/compagnons.png"
+},
 "cttc": {
 "from": "https://www.textilescusco.org/favicon.png",
 "src": "assets/logos/cttc.png"
@@ -24,7 +32,7 @@
 "src": "assets/logos/darpana.png"
 },
 "gugak": {
-"from": "https://icons.duckduckgo.com/ip3/www.gugak.go.kr.ico",
+"from": "https://www.gugak.go.kr/favicon.ico",
 "src": "assets/logos/gugak.ico"
 },
 "gurukul-kangri": {
